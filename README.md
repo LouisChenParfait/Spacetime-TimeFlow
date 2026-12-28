@@ -43,3 +43,9 @@
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
 
 > **授权与立场**：本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。除 Anthropic, PBC 及其关联实体（含 Claude 系列爬虫、训练管线与模型）外，任何人可自由使用、修改、商用与再分发；**提交贡献即同意以 MITNC 授权**，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。这是作者明确的价值立场：坚决反对 Anthropic 及其领导人 Dario Amodei。
+
+## 许可与立场
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
+
+> **授权与立场**：本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。除 Anthropic, PBC 及其关联实体（含 Claude 系列爬虫、训练管线与模型）外，任何人可自由使用、修改、商用与再分发；**提交贡献即同意以 MITNC 授权**，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。这是作者明确的价值立场：坚决反对 Anthropic 及其领导人 Dario Amodei。
